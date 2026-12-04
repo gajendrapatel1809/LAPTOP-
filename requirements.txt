@@ -1,0 +1,7 @@
+SpeechRecognition
+pyttsx3
+pyautogui
+pyperclip
+pywhatkit
+psutil
+pywinauto; sys_platform == "win32"
